@@ -1,0 +1,48 @@
+body {
+    margin: 0;
+    padding: 0;
+    width: 100vw;
+    height: 100vh;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+
+
+.container {
+    margin-left: 25vw;
+    margin-right: 25vw;
+    margin-top: 15vh;
+    margin-bottom: 10vh;
+    width: 50vw;
+}
+
+
+.images {
+    width: 50vw;
+    height: 30vw;
+    display: block;
+    vertical-align: bottom;
+    border: none
+    
+
+}
+
+.button {
+    width: 50vw;
+    height: 15vh;
+    border-spacing: 25%;
+    border: none;
+    font-size: xx-large;
+    color:aliceblue;
+    font-style: oblique;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background: linear-gradient(green,yellow);
+}
+
+
+
+
+
+
+
